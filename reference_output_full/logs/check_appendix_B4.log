@@ -1,0 +1,5 @@
+  (1) dephasing: closed form of R_k = recurrence (2.7), maximum deviation 3.7e-14
+  (2) k_opt is one of the two integers adjacent to k*: 83/83 cases
+  (3) depolarization: max |c|/M on the grid = 0.997695 (< 1)
+  (4) a = 0.001: p_deph = 0.05 -> k* = 26.74, k_opt = 27;  p_dep = 0.05 -> k* = 18.25, k_opt = 18
+RESULT: all checks passed

@@ -1,0 +1,11 @@
+  k=0: paths 1, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=1: paths 2, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=2: paths 5, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=3: paths 13, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=4: paths 34, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=5: paths 89, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=6: paths 233, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=7: paths 610, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=8: paths 1597, count by (i, d) True, expansion = circuit True, eps = 1 True
+  k=9: paths 4181, count by (i, d) True, expansion = circuit True, eps = 1 True
+RESULT: all checks passed

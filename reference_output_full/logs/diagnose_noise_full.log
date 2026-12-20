@@ -1,0 +1,5 @@
+== D1 on the full register (depolarization and depol.+oracle phase) ==
+  n=3 d=0.0 p=0.02: order 3, max residual 1.19e-15  OK
+  n=3 d=0.1 p=0.02: order 3, max residual 1.30e-15  OK
+  n=4 d=0.0 p=0.02: order 3, max residual 1.30e-15  OK
+  n=4 d=0.1 p=0.02: order 3, max residual 2.55e-15  OK

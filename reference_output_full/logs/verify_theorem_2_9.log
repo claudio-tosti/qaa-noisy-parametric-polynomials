@@ -1,0 +1,28 @@
+Theorem 2.9 (exact arithmetic)
+  a=1/10, q=9/10, k=1: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=9/10, k=2: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=9/10, k=3: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=9/10, k=4: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=9/10, k=5: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=1/3, k=1: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=1/3, k=2: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=1/3, k=3: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=1/3, k=4: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=1/10, q=1/3, k=5: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=9/10, k=1: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=9/10, k=2: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=9/10, k=3: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=9/10, k=4: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=9/10, k=5: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=1/3, k=1: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=1/3, k=2: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=1/3, k=3: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=1/3, k=4: trajectories True, (2.9) True, counter-check with iter. 1 False
+  a=3/37, q=1/3, k=5: trajectories True, (2.9) True, counter-check with iter. 1 False
+Combined law, coherent error + dephasing
+  a=1/7, q=3/5, eps=(3/5)+(4/5)i, k=1: combined law True
+  a=1/7, q=3/5, eps=(3/5)+(4/5)i, k=2: combined law True
+  a=1/7, q=3/5, eps=(3/5)+(4/5)i, k=3: combined law True
+  a=1/7, q=3/5, eps=(3/5)+(4/5)i, k=4: combined law True
+  a=1/7, q=3/5, eps=(3/5)+(4/5)i, k=5: combined law True
+RESULT: all checks passed

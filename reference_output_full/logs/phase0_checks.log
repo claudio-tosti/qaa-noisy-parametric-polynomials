@@ -1,0 +1,37 @@
+== F1 noisy k_opt criterion ==
+  [OK] F1 coherent: k_opt = min{k: t_k(a_eff) + t_{k+1}(a_eff) <= 0} (5000 random)  — 0 mismatches
+  [OK] F1 dephasing: k_opt = min{k: R_{k+1}(b,q) >= R_k(b,q)} (3000 random)  — 0 mismatches
+  [OK] F1 q = 1: on the first lobe the Bloch criterion is the ideal t_k + t_{k+1} <= 0
+== F2 noisy App. A (coherent): complex powers at a_eff ==
+  [OK] F2 t_k(a_eff) = (lam^{k+1/2}+lam*^{k+1/2})/(lam^{1/2}+lam*^{1/2}), lam = 1-2a_eff+2i sqrt(a_eff(1-a_eff))  — max err 2.8e-15
+  [OK] F2 phi_eff/2 = sum C(2n,n)/4^n a_eff^{n+1/2}/(2n+1)  (series of App. A at a_eff)  — 0.0e+00
+== F3 noisy asymptotics ==
+             a     d  k* exact   pi/(4sqrt(a+d^2/16))-1/2    P_max  a/(a+d^2/16)
+         1e-04  0.01     75.69                      75.69   0.9412        0.9412
+         1e-04  0.03     62.33                      62.33   0.6400        0.6400
+         1e-04  0.10     28.67                      28.67   0.1379        0.1379
+         1e-05  0.01    194.33                     194.33   0.6154        0.6154
+         1e-05  0.03     95.99                      95.99   0.1509        0.1509
+         1e-05  0.10     30.67                      30.67   0.0157        0.0157
+         1e-06  0.01    291.19                     291.19   0.1379        0.1379
+         1e-06  0.03    103.30                     103.30   0.0175        0.0175
+         1e-06  0.10     30.89                      30.89   0.0016        0.0016
+  [OK] F3 coherent: k* ~ pi/(4 sqrt(a + d^2/16)) - 1/2, P_max ~ a/(a + d^2/16) (rel. err < 1%)  — worst 5.6e-05
+     saturation a -> 0: k* -> pi/d - 1/2 : [313.66, 30.92] vs [313.66, 30.92]
+             a      p  k_opt    P_max  (1+q^(k/2))/2  (1+e^(-p pi/(4 sqrt a)))/2
+         1e-03  0.001     24   0.9873         0.9881                      0.9877
+         1e-03  0.005     24   0.9409         0.9432                      0.9416
+         1e-03  0.020     25   0.7989         0.8002                      0.8043
+         1e-04  0.001     78   0.9622         0.9624                      0.9622
+         1e-04  0.005     79   0.8359         0.8362                      0.8376
+         1e-04  0.020     91   0.5775         0.5780                      0.6039
+     fine grid: max |P_max - (1+q^(k/2))/2| = 5.95e-03 at a = 0.001, p = 0.0150, k_opt = 24; profiles without a maximum: 0
+  [OK] F3 dephasing (Sec. 4.2): |P_max - (1 + q^{k_opt/2})/2| <= 6e-3 for 1e-4 <= a <= 1e-3, p <= 0.02 (fine grid)  — worst 5.95e-03
+== F4 orders under noise: contributions c_{k,i}(eps) Y^i at k_opt (a = 1/16) ==
+     d=0.0: k_opt=3: i=0: 1.0000+0.0000j, i=1: -1.5000+0.0000j, i=2: 0.3125+0.0000j, i=3: -0.0156+0.0000j  sum=-0.2031+0.0000j
+     d=0.3: k_opt=2: i=0: 1.0000+0.0000j, i=1: -0.7114-0.1814j, i=2: 0.0584+0.0181j  sum=0.3470-0.1633j
+  [OK] F4 orders computed (identity verified in noisy_polynomials C4)
+== F5 paths under dephasing: damping q^{Hamming} between paths (exact) ==
+  [OK] F5 P_k = a sum_{paths p,p'} w_p w_p' q^{|R_p xor R_p'|}, R = steps spent in the target
+
+SUMMARY: 9/9 checks passed

@@ -1,0 +1,55 @@
+== D1: exact recurrence of the differenced profile (rational arithmetic) ==
+  a=1/10  ideal                                order 2  residual 0 (exact)
+  a=1/10  coherent cos d=99/101                order 2  residual 0 (exact)
+  a=1/10  coherent cos d=4/5                   order 2  residual 0 (exact)
+  a=1/10  dephasing p=1/100                    order 2  residual 0 (exact)
+  a=1/10  dephasing p=1/5 (overdamped a=1/65)  order 2  residual 0 (exact)
+  a=1/10  depolarization p=1/100               order 3  residual 0 (exact)
+  a=1/10  deph.1/100 + depol.1/50              order 3  residual 0 (exact)
+  a=1/10  coherent 99/101 + deph.1/100         order 3  residual 0 (exact)
+  a=1/10  coh. + deph. + depol.                order 4  residual 0 (exact)
+  a=1/17  ideal                                order 2  residual 0 (exact)
+  a=1/17  coherent cos d=99/101                order 2  residual 0 (exact)
+  a=1/17  coherent cos d=4/5                   order 2  residual 0 (exact)
+  a=1/17  dephasing p=1/100                    order 2  residual 0 (exact)
+  a=1/17  dephasing p=1/5 (overdamped a=1/65)  order 2  residual 0 (exact)
+  a=1/17  depolarization p=1/100               order 3  residual 0 (exact)
+  a=1/17  deph.1/100 + depol.1/50              order 3  residual 0 (exact)
+  a=1/17  coherent 99/101 + deph.1/100         order 3  residual 0 (exact)
+  a=1/17  coh. + deph. + depol.                order 4  residual 0 (exact)
+  a=1/65  ideal                                order 2  residual 0 (exact)
+  a=1/65  coherent cos d=99/101                order 2  residual 0 (exact)
+  a=1/65  coherent cos d=4/5                   order 2  residual 0 (exact)
+  a=1/65  dephasing p=1/100                    order 2  residual 0 (exact)
+  a=1/65  dephasing p=1/5 (overdamped a=1/65)  order 2  residual 0 (exact)
+  a=1/65  depolarization p=1/100               order 3  residual 0 (exact)
+  a=1/65  deph.1/100 + depol.1/50              order 3  residual 0 (exact)
+  a=1/65  coherent 99/101 + deph.1/100         order 3  residual 0 (exact)
+  a=1/65  coh. + deph. + depol.                order 4  residual 0 (exact)
+== D2: oscillating part = alpha^{k/2}[A t_k(b_eff) + B s_k(b_eff)] (dephasing) ==
+  a=1/10  p=    19/200  b_eff - b = -7.7778e-04                   residual 0 (exact)
+  a=1/10  p=   99/5000  b_eff - b = -2.8571e-05                   residual 0 (exact)
+  a=1/10  p= 199/20000  b_eff - b = -7.0707e-06                   residual 0 (exact)
+  a=1/17  p=    19/200  b_eff - b = -1.5475e-03                   residual 0 (exact)
+  a=1/17  p=   99/5000  b_eff - b = -5.6846e-05                   residual 0 (exact)
+  a=1/17  p= 199/20000  b_eff - b = -1.4068e-05                   residual 0 (exact)
+  a=1/65  p=    19/200  b_eff - b = -2.4412e-03                   residual 0 (exact)
+  a=1/65  p=   99/5000  b_eff - b = -8.9675e-05                   residual 0 (exact)
+  a=1/65  p= 199/20000  b_eff - b = -2.2192e-05                   residual 0 (exact)
+== D3: direction of the shift (b = 4a(1-a)) ==
+  a=1/10  coherent  d=0.05 : b_eff - b = +3.999e-04
+  a=1/10  coherent  d=0.2  : b_eff - b = +6.379e-03
+  a=1/10  dephasing p=0.01 : b_eff - b = -7.143e-06
+  a=1/10  dephasing p=0.05 : b_eff - b = -1.943e-04
+  a=1/10  depolarization   : b_eff - b = 0 (pair r e^(+-i 4 theta))
+  a=1/17  coherent  d=0.05 : b_eff - b = +4.865e-04
+  a=1/17  coherent  d=0.2  : b_eff - b = +7.760e-03
+  a=1/17  dephasing p=0.01 : b_eff - b = -1.421e-05
+  a=1/17  dephasing p=0.05 : b_eff - b = -3.866e-04
+  a=1/17  depolarization   : b_eff - b = 0 (pair r e^(+-i 4 theta))
+  a=1/65  coherent  d=0.05 : b_eff - b = +5.870e-04
+  a=1/65  coherent  d=0.2  : b_eff - b = +9.363e-03
+  a=1/65  dephasing p=0.01 : b_eff - b = -2.242e-05
+  a=1/65  dephasing p=0.05 : b_eff - b = -6.099e-04
+  a=1/65  depolarization   : b_eff - b = 0 (pair r e^(+-i 4 theta))
+  RESULT: all exact checks passed

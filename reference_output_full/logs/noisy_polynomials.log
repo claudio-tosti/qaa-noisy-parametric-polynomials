@@ -1,0 +1,54 @@
+== Same path as the ideal case (Lemma 2.1 -> (2.3) -> Prop 2.2 -> Thm 2.4) ==
+  [OK] (2.3') t_k = 1 + Y sum_{i<k} [k-i]_eps t_i,  [n]_eps = 1+eps+...+eps^(n-1)  (ideal: 1 - 4a sum (k-i) t_i)
+  [OK] (2.3') s_k = t_k + (1+eps) sum_{i<k} eps^(k-1-i) t_i  (ideal: s_k = t_k + 2 sum t_i)
+  [OK] Prop 2.2' proof step: S_k - (1+eps) S_{k-1} + eps S_{k-2} = t_{k-1}  (ideal: second difference)
+  [OK] dephasing, each trajectory: Lemma 2.1 with eps_j = +-1, cumulative form, integer polys in a
+  [OK] dephasing: P_k = a sum_traj w_traj s_traj(a)^2 = moment recursion (exact, k <= 7)
+== Coherent oracle phase error: polynomials in Z[a, eps] ==
+  [OK] C1 circuit recursion = full state vector (N=16, eps=(3+4i)/5, k<=12, exact)
+  [OK] C2 t_{k+1} = (1-2a)(1+eps) t_k - eps t_{k-1}, same for s (identity in Z[a,eps])
+  [OK] C3 Q_k = 2a(1+eps) eps^k  (ideal eps=1: Q_k = 4a)
+  [OK] C3' normalization (1-a)|t_k|^2 + a|s_k|^2 = 1 (exact, |eps| = 1)
+  [OK] C4 t_k = sum_i c_{k,i}(eps) Y^i, s_k = sum_i d_{k,i}(eps) Y^i, Y = -2a(1+eps)
+  [OK] C4' c_{k,i}(1) = C(k+i,2i) and d_{k,i}(1) = (2k+1)/(2i+1) C(k+i,2i)  (Thm 2.4 recovered)
+     first noisy polynomials (coefficients of Y^i, as polynomials in alpha = eps):
+       t_0 = (1)Y^0
+       t_1 = (1)Y^0 + (1)Y^1
+       t_2 = (1)Y^0 + (2 + 1α^1)Y^1 + (1)Y^2
+       t_3 = (1)Y^0 + (3 + 2α^1 + 1α^2)Y^1 + (3 + 2α^1)Y^2 + (1)Y^3
+       t_4 = (1)Y^0 + (4 + 3α^1 + 2α^2 + 1α^3)Y^1 + (6 + 6α^1 + 3α^2)Y^2 + (4 + 3α^1)Y^3 + (1)Y^4
+  [OK] C5 t_k = e^{ikd/2} e^{id/4}[cos(d/4) V_k(1-2a_eff) - i sin(d/4) W_k(1-2a_eff)]  — max err 7.5e-12
+== C6 optimal iteration count under coherent error (Thm 4.1 with a -> a_eff) ==
+  [OK] C6 k_opt = floor(pi/(4 phi_eff)), sin^2 phi_eff = a_eff  (20000 random (a, d))  — 0 mismatches
+  [OK] C6' P(k_opt) <= a cos^2(d/4)/a_eff  (value at the continuous maximum)  — max excess 0.0e+00
+     examples: a, d -> P_max_true, a cos^2(d/4)/a_eff
+       a=1/1024, d=0.05: k_opt=23, P=0.8621, bound=0.8622
+       a=1/1024, d=0.2: k_opt=13, P=0.2806, bound=0.2808
+       a=1/64, d=0.2: k_opt=5, P=0.8570, bound=0.8637
+       a=1/16, d=0.5: k_opt=2, P=0.7845, bound=0.8085
+== C7 certainty (QAA Thm 6.2(i)) under coherent error ==
+  [OK] C7 with eps != 1 no (a, k) gives success with certainty (grid 400 x 200, k <= 40)  — min(1 - P) = 8.18e-07
+== C8 valuations (QAA Prop. 6.1) for the basic polynomials T_k(Y, alpha) ==
+  [OK] C8 v_p(T_k) = k v_p(Y) whenever v_p(Y) < 0 <= v_p(alpha)  (p = 2, 3, 5; k < 25)
+== Dephasing: moment recursion from the circuit, polynomials in Z[b, q] ==
+  [OK] C1 moment recursion (X,Z,W) = density matrix, normalization (1-a)X + aZ = 1 (exact)
+  [OK] C2 R_{k+1} = (1+q)(1-2b) R_k - q R_{k-1}  (identity in Z[b,q])
+  [OK] C3 Q_k = R_k^2 - (1+q)(1-2b) R_k R_{k-1} + q R_{k-1}^2 = q^{k-1} Q_1, Q_1 = 2b[(3q-1) + 4b(1-q)]  (q = 1: 4b)
+  [OK] C4 R_k = T_k(Y,q) - 2b(1-q) U_{k-1}(Y,q), integer coefficients; R_k(b,1) = t_k(b)
+  [OK] C4' 2P_k - 1 = -(1-2a) R_k(4a(1-a), q) against the circuit (exact)
+     first dephasing polynomials R_k(b, q):
+       R_0 = 1·b^0q^0
+       R_1 = 1·b^0q^0 + -4·b^1q^0
+       R_2 = 1·b^0q^0 + -6·b^1q^0 + -6·b^1q^1 + 8·b^2q^0 + 8·b^2q^1
+       R_3 = 1·b^0q^0 + -8·b^1q^0 + -10·b^1q^1 + -6·b^1q^2 + 20·b^2q^0 + 40·b^2q^1 + 20·b^2q^2 + -16·b^3q^0 + -32·b^3q^1 + -16·b^3q^2
+== C7 certainty under dephasing (QAA Thm 6.2(ii)) ==
+  [OK] C7d a = 1/4: P_k = 1 only for k = 1 when q < 1 (ideal: every k = 1 mod 3), exact
+  [OK] C7d' a != 1/4: no certainty (grid 300 a x 4 q, k <= 60)  — min(1 - P) = 2.13e-05
+== C9 floating-point stability (Table 6): max error over k = 0..k_opt, exact reference ==
+          a     k  coh. (2.2)  coh. (2.6)  deph. (2.4)  deph. (2.7)
+      2^-10    25     2.5e-16     1.4e-14      4.4e-16      4.0e-15
+      2^-16   201     5.4e-16     2.1e-13      2.6e-15      1.7e-13
+      2^-20   804     1.2e-15     1.8e-12      5.6e-16      1.6e-13
+  [OK] Table 6: circuit recursion (2.2) and moment recursion (2.4) stay below 1e-13 (max over k)
+
+SUMMARY: 24/24 checks passed

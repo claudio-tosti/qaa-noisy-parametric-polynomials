@@ -1,0 +1,28 @@
+{
+ "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "numpy": "2.4.6",
+ "scipy": "1.16.3",
+ "matplotlib": "3.10.0",
+ "long": true,
+ "date_utc": "2026-11-17T06:28:09Z",
+ "scripts": {
+  "baseline_comparison.py": "c577dbd31b6a52ad83a02983c6d15d76ac50939205be866b12cbb664fc79e49d",
+  "check_appendix_B4.py": "070f0591379cebee919d2b3a64a60d1662bcfa0f7129ef22c74c00c39ce16624",
+  "check_table8.py": "22a37ab3e0a80e279901f7c5e3ed6bae1038736d54860b749fdac5b04ba0d64b",
+  "circuits.py": "fdf71a0407f596bb72af060d7aa41bba3d85ccb6c4678ef74d1873d470515ec7",
+  "colab_run_all.py": "39b056b6f2a0a41451523f547b6a084ac6818c9971fc8875814cc40415f02974",
+  "diagnose_noise.py": "e8beb6b188e56eaecd730c9b94d319048cad5ee991af93d06f9b0619147fbf9b",
+  "make_figs.py": "33bc2394fe718daf86faa349b4029df01482c66878946725bc5cb541beb3685f",
+  "noisy_polynomials.py": "a2842e4033fead2851c6680fc040de3af6233eeb864f3b19191d194506f4595d",
+  "phase0_checks.py": "17e3e93718986427676f5041e85c43df98a80472e9cded4f457bd4d9d0089de9",
+  "rev4_numbers.py": "a7142d33d20a4df2663a0c482c994b1845a333be39f9cc21bad03877b057ce66",
+  "sim.py": "8d92fb78e33510a1639ab9e96e661869a9fa535c373023d15e14651506a7fa6e",
+  "table_gate_level_targets.py": "41fbe88a2d234f9a2f8b8f0b92bbca952bb41a7e5872435879747b5c60d36c35",
+  "test_sim.py": "59defa63cb8e2983be6603cc2a7f596b1061316036d6818933363a01f2663c87",
+  "validate_gate_level.py": "797f2a9f7136be2d47a5563e3d3bbc753c55002d6317bc61ff278df3f91d07f1",
+  "verify_theorem_2_8.py": "b6a7cca75110e0dacf3c38a845705ce0ea93fd82914695e755d5595901f35807",
+  "verify_theorem_2_9.py": "1423b7c294bd3c8a23c427ec78c42a1b5566a8af76c7c5b9040d0e962828d7a7"
+ }
+}
